@@ -10,7 +10,7 @@ Contact the lab at CSILab@gov.bc.ca
 
 At the lab, Agile product development teams deliver better services that include a digital component. They are supported to deliver quickly (within a year) with a [DevOps Platform](https://blog.xebialabs.com/2018/10/16/devops-101-what-is-a-devops-platform/) as well as training, coaching, and facilitation to define their problem, discover a proof of concept (alpha), and release beta and live products. Teams journey through the lab and return to their home organizations, which are supported to adopt Agile mindsets and DevOps practices.
 
-Where in the BC Government does the Lab reside?
+## Where in the BC Government does the Lab reside?
 
 The CSI Lab belongs to the Digital Services Office (DSO): part of a larger division within the Ministry of Citizens Services. Funding for Lab Operations is provided by this agency, while funding for team resources is the responsibility of the team's home Ministry.
 
