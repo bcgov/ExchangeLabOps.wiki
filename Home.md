@@ -1,8 +1,8 @@
-# Continuous Service Improvement (CSI) Lab Operations Wiki
+# Exchange Lab Operations Wiki
 
-The CSI Lab is a digital delivery space that hosts a community of BC Public Service employees and technology sector partners who work on teams to deliver government services.
+The Exchange Lab is a digital delivery space that hosts a community of BC Public Service employees and technology sector partners who work on teams to deliver government services.
 
-This Repo contains resources the Lab Operations team makes available for Lab Residents, and those curious about how we run the lab. We always welcome feedback!
+This Repo contains resources the BCDevExchange Operations team makes available for Lab Residents, and those curious about how we run the lab. We always welcome feedback!
 
 Contact the lab at ExchangeLab@gov.bc.ca
 
