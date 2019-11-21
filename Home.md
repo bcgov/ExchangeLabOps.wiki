@@ -4,7 +4,7 @@ The CSI Lab is a digital delivery space that hosts a community of BC Public Serv
 
 This Repo contains resources the Lab Operations team makes available for Lab Residents, and those curious about how we run the lab. We always welcome feedback!
 
-Contact the lab at CSILab@gov.bc.ca
+Contact the lab at ExchangeLab@gov.bc.ca
 
 ## What happens at the Lab?
 
@@ -12,9 +12,9 @@ At the lab, Agile product development teams deliver better services that include
 
 ## Where in the BC Government does the Lab reside?
 
-The CSI Lab belongs to the Digital Services Office (DSO): part of a larger division within the Ministry of Citizens Services. Funding for Lab Operations is provided by this agency, while funding for team resources is the responsibility of the team's home Ministry.
+The Exchange Lab belongs to the Digital Services Office (DSO): part of a larger division within the Ministry of Citizens' Services. Funding for Lab Operations is provided by this agency, while funding for team resources is the responsibility of the team's home Ministry.
 
-The Lab is also part of a broader suite of programs delivered by a variety of corporate agencies that aim to modernize how government works. Other programs working together with the CSI Lab include:
+The Lab is also part of a broader suite of programs delivered by a variety of corporate agencies that aim to modernize how government works. Other programs working together with the Exchange Lab include:
 
 * [BCDevelopersExchange](https://developer.gov.bc.ca/)
 * [Startup in Residence (STIR)](https://www2.gov.bc.ca/gov/content/employment-business/business/business-government/startup-in-residence)
